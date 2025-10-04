@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>lanas & lanas - Productos</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap"> 
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="icon" type="image/png" href="./assets/Tienda.jpg">
+</head>
+<body>
+    <header class="bg-ligth border-bottom">
+        <nav class="container navbar navbar-expand-md navbar-light">
+            <a class="navbar-brand-fw-bold" href="../index.html">Lanas y lanas</a>
+            <button class="navbar-toggler" type="button" data-bs.toggle="collapse" data-bs-target="#mainNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="mainNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="../index.html">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="./productos.html">Productos</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="contacto.html">Contacto</a></li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="carrito.html">Carrito <i class="bi bi-cart"></i> <span id="cart-count">0</span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </nav>          
+    </header>
+    <div class="media-wrap">
+      <iframe width="560" height="315" src="https://www.youtube.com/embed/tSzjblRhLyc?si=JfiWA_LSUc9udLBX&mute=1&" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </div>
+    <main class="container my-4">
+        <h1 class="h3 mb-4 text-center">Todos los productos</h1>
+            <div class="row">
+                <div class="col-6 col-md-3 mb-4">
+                    <div class="card h-100">
+                        <img src="../assets/Snowman.jpg" class="card-img-top img-fluid" alt="Snowman">
+                        <div class="card-body text-center d-flex flex-column">
+                            <h5 class="card-tittle">Hombre de nieve</h5>
+                            <p class="text-success fw-bold mb-1">$10.000</p>
+                            <button class="btn btn-primary mt-auto add-to-cart" data-id="1" data-name="Snowman" data-price="10000"> Agregar al carrito
+                            </button>
+                            <button class="btn btn-link mt-2" data-bs-toggle="modal" data-bs-target="#product1Modal">
+                                Ver detalles
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-3 mb-4">
+                    <div class="card h-100">
+                        <img src="../assets/Hormigas.jpg" class="card-img-top img-fluid" alt="Hormiga Culona">
+                        <div class="card-body text-center d-flex flex-column">
+                            <h5 class="card-tittle">Hormiga culona</h5>
+                            <p class="text-success fw-bold mb-1">$10.000</p>
+                            <button class="btn btn-primary mt-auto add-to-cart" data-id="2" data-name="Hormiga culona" data-price="10000"> Agregar al carrito
+                            </button>
+                            <button class="btn btn-link mt-2" data-bs-toggle="modal" data-bs-target="#product2Modal">
+                                Ver detalles
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-3 mb-4">
+                    <div class="card h-100">
+                        <img src="../assets/Caballo.jpg" class="card-img-top img-fluid" alt="Caballo">
+                        <div class="card-body text-center d-flex flex-column">
+                            <h5 class="card-tittle">Mini Amigurumi Caballo</h5>
+                            <p class="text-success fw-bold mb-1">$10.000</p>
+                            <button class="btn btn-primary mt-auto add-to-cart" data-id="3" data-name="Mini Amigurumi Caballo" data-price="10000"> Agregar al carrito
+                            </button>
+                            <button class="btn btn-link mt-2" data-bs-toggle="modal" data-bs-target="#product3Modal">
+                                Ver detalles
+                            </button>
+                        </div>
+                    </div>
+                </div>   
+            </div>
+            <div id="add-to-cart-msg" class="alert alert-success position-fixed bottom-0 enda-0 me-3 mb-3" style="display:none">
+                Producto añadido al carrito
+            </div>
+    </main>
+<!-- Modals de detalles de producto (galerías) -->
+  <!-- Modal Producto 1 -->
+  <div class="modal fade" id="product1Modal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title">Hombres de nieve - Imágenes</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+        </div>
+        <div class="modal-body">
+          <div id="carouselProduct1" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-inner">
+              <div class="carousel-item active">
+                <img src="../assets/Snowman2.jpg" class="d-block w-100" alt="Snowman imagen 1">
+              </div>
+              <div class="carousel-item">
+                <img src="../assets/Snoman3.jpg" class="d-block w-100" alt="Snowman imagen 2">
+              </div>
+              <div class="carousel-item">
+                <img src="../assets/Snoman4.jpg" class="d-block w-100" alt="Snowman imagen 3">
+              </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselProduct1" data-bs-slide="prev">
+              <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+              <span class="visually-hidden">Anterior</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselProduct1" data-bs-slide="next">
+              <span class="carousel-control-next-icon" aria-hidden="true"></span>
+              <span class="visually-hidden">Siguiente</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- Modal Producto 2 -->
+  <div class="modal fade" id="product2Modal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title">Hormiga culona - Imágenes</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+        </div>
+        <div class="modal-body">
+          <div id="carouselProduct2" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-inner">
+              <div class="carousel-item active">
+                <img src="../assets/Hormigas1.jpg" class="d-block w-100" alt="Hormigas imagen 1">
+              </div>
+              <div class="carousel-item">
+                <img src="../assets/Hormigas2.jpg" class="d-block w-100" alt="Hormigas imagen 2">
+              </div>
+              <div class="carousel-item">
+                <img src="../assets/Hormigas3.jpg" class="d-block w-100" alt="Hormigas imagen 3">
+              </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselProduct2" data-bs-slide="prev">
+              <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+              <span class="visually-hidden">Anterior</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselProduct2" data-bs-slide="next">
+              <span class="carousel-control-next-icon" aria-hidden="true"></span>
+              <span class="visually-hidden">Siguiente</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+    <!-- Modal Producto 3 -->
+  <div class="modal fade" id="product3Modal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title">Mini Amigurumi Caballo - Imágenes</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+        </div>
+        <div class="modal-body">
+          <div id="carouselProduct3" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-inner">
+              <div class="carousel-item active">
+                <img src="../assets/Caballo1.jpg" class="d-block w-100" alt="Caballo imagen 1">
+              </div>
+              <div class="carousel-item">
+                <img src="../assets/Caballo2.jpg" class="d-block w-100" alt="Caballo imagen 2">
+              </div>
+              <div class="carousel-item">
+                <img src="../assets/Caballo.jpg" class="d-block w-100" alt="Caballo imagen 3">
+              </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselProduct3" data-bs-slide="prev">
+              <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+              <span class="visually-hidden">Anterior</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselProduct3" data-bs-slide="next">
+              <span class="carousel-control-next-icon" aria-hidden="true"></span>
+              <span class="visually-hidden">Siguiente</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+    <footer class="bg-dark text-white text-center py-3">
+        <p>&copy;2025 Lanas y Lanas - Todos los derechos reservados</p>
+    </footer>
+
+    <!-- Scripts JavaScript -->
+  <script src="https://code.jquery.com/jquery-3.7.0.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="../js/script.js"></script>
+</body>
+</html>
